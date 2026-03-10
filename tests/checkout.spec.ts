@@ -5,7 +5,7 @@ import { InventoryPage } from '../pages/inventory.page';
 import { CartPage } from '../pages/cart.page';
 import { CheckoutPage } from '../pages/checkout.page';
 
-import { testUser, customerInfo } from '../fixtures-temp/test-data';
+import { testUser, customerInfo } from '../fixtures/test-data';
 
 test('User can complete purchase flow', async ({ page }) => {
 
